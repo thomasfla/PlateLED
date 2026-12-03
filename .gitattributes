@@ -1,0 +1,8 @@
+# Preserve the exact bytes of KiCad files and order CSVs.
+* -text
+
+# Treat preview images and component models as binary assets.
+*.png binary
+*.step binary
+*.stp binary
+*.wrl binary

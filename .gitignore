@@ -1,0 +1,18 @@
+# KiCad local state, lock files and recovery copies
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.kicad_sym-bak
+*-backups/
+_autosave-*
+*-save.kicad_*
+
+# Editor and operating-system files
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
