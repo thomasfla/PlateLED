@@ -21,16 +21,14 @@ The panel's **24LC02BT-I/OT EEPROM** stores LED identity, string arrangement, **
 
 ## Selected LEDs
 
-Indicative Mouser prices: **€/LED, 100+ units, excluding VAT/shipping**, **3 December 2026**.
+| Target | Manufacturer / selected part | Manufacturer wavelength | Absolute CW max. | Vf min / typ / max; test current |
+|---|---|---|---:|---|
+| 470 nm | American Bright AB-PL3535C470-3VX3 | 465 nm typical **dominant**; 455–475 nm | 800 mA | 2.85 / 3.10 / 3.60 V; 350 mA |
+| 365 nm | Würth 15335337AA350 | 365 nm typical **peak**; no guaranteed min/max specified | 700 mA | 3.40 / 3.80 / 4.40 V; 500 mA |
+| 310 nm | Luminus XBT-3535-UV-A130H-M-CB-300-00 | 308 nm family; **300–315 nm** ordering range | **225 mA** | 5.00 / 5.60 / 7.00 V; 150 mA |
+| 418 nm | Luminus SST-10-UV-A130-G415-00 | 415 nm typical peak; **410–420 nm** ordering range | 1,500 mA | 2.80 / 3.20 / 4.00 V; 500 mA |
 
-| Target | Manufacturer / selected part | Manufacturer wavelength | Absolute CW max. | Vf min / typ / max; test current | Mouser €/LED |
-|---|---|---|---:|---|---:|
-| 470 nm | American Bright [AB-PL3535C470-3VX3](https://www.mouser.fr/fr/ProductDetail/American-Bright-LED/AB-PL3535C470-3VX3) | 465 nm typical **dominant**; 455–475 nm | 800 mA | 2.85 / 3.10 / 3.60 V; 350 mA | 0.611 |
-| 365 nm | Würth [15335337AA350](https://www.mouser.fr/fr/ProductDetail/Wurth-Elektronik/15335337AA350) | 365 nm typical **peak**; no guaranteed min/max specified | 700 mA | 3.40 / 3.80 / 4.40 V; 500 mA | 9.57 |
-| 310 nm | Luminus [XBT-3535-UV-A130H-M-CB-300-00](https://www.mouser.com/en/ProductDetail/Luminus-Devices/XBT-3535-UV-A130H-M-CB-300-00?qs=IKkN%2F947nfCah%2FvUXVr1TQ%3D%3D) | 308 nm family; **300–315 nm** ordering range | **225 mA** | 5.00 / 5.60 / 7.00 V; 150 mA | [9.94](https://eu.mouser.com/fr/c/optoelectronics/led-lighting/leds-light-emitting-diodes/uv-leds/?packaging=Cut+Tape&pg=2) |
-| 418 nm | Luminus [SST-10-UV-A130-G415-00](https://www.mouser.fr/fr/ProductDetail/Luminus-Devices/SST-10-UV-A130-G415-00) | 415 nm typical peak; **410–420 nm** ordering range | 1,500 mA | 2.80 / 3.20 / 4.00 V; 500 mA | 2.18 |
-
-Thermally derate these absolute maxima; use **≤150 mA initially for UVB**. Exact 470/310/418 nm peaks are not guaranteed. Datasheets: [American Bright](https://www.mouser.com/datasheet/3/1402/1/AB_PL3535CXXX_3VX3.pdf), [Würth](https://www.we-online.com/components/products/datasheet/15335337AA350.pdf), [XBT](https://download.luminus.com/datasheets/Luminus_XBT-3535-UV-Mini-308_Datasheet.pdf), [SST-10](https://download.luminus.com/datasheets/Luminus_SST-10-UV_Datasheet.pdf).
+Thermally derate these absolute maxima; use **≤150 mA initially for UVB**. Exact 470/310/418 nm peaks are not guaranteed. Datasheets: American Bright, [Würth](https://www.we-online.com/components/products/datasheet/15335337AA350.pdf), [XBT](https://download.luminus.com/datasheets/Luminus_XBT-3535-UV-Mini-308_Datasheet.pdf), [SST-10](https://download.luminus.com/datasheets/Luminus_SST-10-UV_Datasheet.pdf).
 
 ## Light output and current estimates
 
