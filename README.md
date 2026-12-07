@@ -47,7 +47,7 @@ Well-centre estimates assume **2 cm distance**, isolated wells, 130° emission, 
 
 ## Assembly and ordering
 
-[mouser-order.csv](mouser-order.csv): **one driver + four panels**, including spares: **110 LEDs per wavelength**, **7 PCB headers**, **4 matching IDC sockets** (two cables). [assembly-bom.csv](assembly-bom.csv) maps parts to references and FIT/DNP populations. Separately buy **2 × [XT30PW-M from TME](https://www.tme.eu/gb/details/xt30pw-m/dc-power-connectors/amass/)**; raw ribbon cable and PSU are also excluded.
+[mouser-order.csv](mouser-order.csv): **one driver + four panels**, including spares: **110 LEDs per wavelength**, **4 × 20-pin Pico mounting strips**, **7 × 40-pin PCB headers**, **4 matching IDC sockets** (two cables). [assembly-bom.csv](assembly-bom.csv) maps parts to references and FIT/DNP populations. Separately buy **2 × [XT30PW-M from TME](https://www.tme.eu/gb/details/xt30pw-m/dc-power-connectors/amass/)**; raw ribbon cable and PSU are also excluded.
 
 **12 channels:** fit R101–R112 (1206 0 Ω), omit R201–R212/R301–R312 and disable CH13–CH24. **24 channels:** omit R101–R112 and fit R201–R212/R301–R312. Never fit both alternatives. The BOMs use 12 channels for blue/UVA/violet and 24 for UVB. Choose the **LED-specific paste profile** before stencil export; `NoPaste` has no LED paste apertures.
 
