@@ -3,12 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Shared 3535 prototype, adapted from LED_SMD:LED_Cree-XP. 1=K left, 2=A right, 3=isolated thermal. Common copper 4.0x3.25mm; body envelope 4.0mm. A130 central stencil windows follow PDS-002674 Rev05; outer paste is an engineered reduction. Reflow/thermal qualification required; not a certified drop-in footprint.")
+	(descr "Shared 3535 prototype, adapted from LED_SMD:LED_Cree-XP. 1=K left, 2=A right, 3=isolated thermal. Common copper 4.0x3.25mm; body envelope 4.0mm. A130 central stencil windows follow PDS-002674 Rev05; asymmetric terminal stencil apertures follow PDS-002674 Rev05. Reflow/thermal qualification required; not a certified drop-in footprint.")
 	(tags "LED 3535 shared thermal isolated 470 365 UVB 415 prototype")
 	(property "Reference" "REF**"
 		(at 0 -3 0)
 		(layer "F.SilkS")
-		(uuid "78af95d0-c56f-4516-b572-420d87a1c282")
+		(uuid "85fcfab8-b398-4a7d-b794-8a21dcb2f777")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -20,7 +20,7 @@
 		(at 0 3 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "61e77740-e76b-47c1-bfb5-b848751b19af")
+		(uuid "fbe24e98-50fa-401a-8f9c-cc574edda884")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f7c87dea-8067-4239-a468-01770a5192cc")
+		(uuid "a5d84a23-0a60-4009-a2f8-ba5d18c382e8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ca5c851e-31de-4e23-98fd-e240cb135d33")
+		(uuid "5bbe9429-b66e-432f-bf07-b6bd7e5e0421")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,7 +64,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "7d3d03e2-0694-4c2d-a642-51bc709e7d3f")
+		(uuid "0edc2eaf-4e3e-4ccb-bb67-da3095dd4ab8")
 	)
 	(fp_line
 		(start -2.5 -2.5)
@@ -74,7 +74,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "0de5474d-7891-4e8b-85a6-083d7042c028")
+		(uuid "e787455b-1740-4a35-a81d-78f9584609c1")
 	)
 	(fp_line
 		(start -2.5 2.5)
@@ -84,7 +84,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "8000b76a-eea2-4135-abdf-edf383a4c677")
+		(uuid "974b0c6c-f598-4c7d-9ff5-f92a53954137")
 	)
 	(fp_line
 		(start 2.5 -2.5)
@@ -94,7 +94,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "1be828a4-ff31-4cf1-baa7-1f1de9090a12")
+		(uuid "19987d4b-952e-4356-8a1c-ec3a2f2dd45a")
 	)
 	(fp_line
 		(start 2.5 2.5)
@@ -104,7 +104,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "323442b9-f543-41b7-8c30-f838d83055ad")
+		(uuid "c51ee626-bdfa-47e8-8567-1ee44e2a1ff9")
 	)
 	(fp_line
 		(start -2 -2)
@@ -114,7 +114,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "6167175f-f52d-447c-9597-0e631a93c112")
+		(uuid "58913f5f-6f25-4b19-94b7-1b8d67bde7c2")
 	)
 	(fp_line
 		(start -2 2)
@@ -124,7 +124,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "68cada0e-f040-4c22-af16-bcc3cbb64c5c")
+		(uuid "eed23d77-09ad-4cdd-986b-94fb8a784180")
 	)
 	(fp_line
 		(start 2 -2)
@@ -134,7 +134,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "c9671402-fbed-4bcb-a8da-03ff52891d79")
+		(uuid "b017de64-4226-4dd6-8ce8-0f9f287b539a")
 	)
 	(fp_line
 		(start 2 2)
@@ -144,12 +144,12 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "6e50029a-0303-4246-9c5f-dd24ed48ea14")
+		(uuid "490b1af2-c4a8-4943-94e5-16ee2939ac6e")
 	)
 	(fp_text user "K"
 		(at -3.05 0 0)
 		(layer "F.SilkS")
-		(uuid "60c64a3a-582c-4a8b-9dfe-1a3100e45518")
+		(uuid "af7bc85d-5d96-467d-996e-662e04d70ef3")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -160,7 +160,7 @@
 	(fp_text user "1 K"
 		(at -1.4375 2.15 0)
 		(layer "F.Fab")
-		(uuid "7903c117-68ac-4973-8519-d79ba651956f")
+		(uuid "7de1b006-844c-4794-bc6b-ecca0c8d743f")
 		(effects
 			(font
 				(size 0.7 0.7)
@@ -171,7 +171,7 @@
 	(fp_text user "3 TH"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "52849966-e225-4c6a-9c9c-3d9c38f78fab")
+		(uuid "e872c6e1-66fe-4966-b1ab-7eb144f14d8c")
 		(effects
 			(font
 				(size 0.65 0.65)
@@ -182,7 +182,7 @@
 	(fp_text user "2 A"
 		(at 1.4375 2.15 0)
 		(layer "F.Fab")
-		(uuid "f3328967-5f87-46bb-b0f5-8746711bc5be")
+		(uuid "4fa6d3b6-2f30-420f-99a6-58220c2e41da")
 		(effects
 			(font
 				(size 0.7 0.7)
@@ -191,39 +191,39 @@
 		)
 	)
 	(pad "" smd rect
-		(at -1.4 0)
-		(size 0.48 3.15)
+		(at -1.335 0)
+		(size 0.58 3.25)
 		(layers "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "1f68c03f-5660-499f-9a59-c0857bfd59f2")
+		(uuid "fc3d2da6-4958-40d9-aeb0-e17555dfe9d0")
 	)
 	(pad "" smd rect
 		(at 0 -1)
 		(size 1.15 0.75)
 		(layers "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "eae2f688-1486-4b8a-93bc-8d30a2c8eb61")
+		(uuid "965742b9-18d5-403b-bba1-bbe906a37cff")
 	)
 	(pad "" smd rect
 		(at 0 0)
 		(size 1.15 0.75)
 		(layers "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "fbb0eeca-4467-4c93-ab08-6e99c4dad80a")
+		(uuid "f9d6ee8d-705e-4c5d-a624-f508f597b12a")
 	)
 	(pad "" smd rect
 		(at 0 1)
 		(size 1.15 0.75)
 		(layers "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "ab4a55be-b141-484b-9104-3ac6035f3b5f")
+		(uuid "89884841-30ac-4131-ae26-9153493c14cc")
 	)
 	(pad "" smd rect
-		(at 1.4 0)
-		(size 0.48 3.15)
+		(at 1.385 0)
+		(size 0.48 3.25)
 		(layers "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "d3540a18-d8ef-4195-b13a-8930e0e56edb")
+		(uuid "0ba1ad3d-3421-471a-b8f1-6902cd4988ff")
 	)
 	(pad "1" smd custom
 		(at -1.4375 0)
@@ -246,7 +246,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "5e061b2e-073c-4b20-a321-3d2f58b72e01")
+		(uuid "541d6baf-3c50-4b84-bed7-a8c614feb8f5")
 	)
 	(pad "2" smd custom
 		(at 1.4375 0)
@@ -269,7 +269,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "c8da27f7-1c6b-4f46-b774-ed06e9547c29")
+		(uuid "a31fee31-e2ff-4149-8ad8-38fb5ad1a95a")
 	)
 	(pad "3" smd rect
 		(at 0 0)
@@ -281,7 +281,7 @@
 		(solder_paste_margin_ratio 0)
 		(clearance 0.3)
 		(zone_connect 0)
-		(uuid "2400bc70-d169-4c87-a492-cefbeca27af6")
+		(uuid "d2c50ed4-d55e-4472-8867-31daa1110a5b")
 	)
 	(embedded_fonts no)
 )
